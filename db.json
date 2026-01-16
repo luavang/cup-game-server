@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "user": "admin",
+      "pass": "$2a$10$PUT_BCRYPT_HASH_HERE",
+      "score": 0,
+      "role": "ADMIN",
+      "banned": false
+    }
+  ]
+}
